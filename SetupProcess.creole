@@ -8,8 +8,8 @@ You enter into the setup process when you visit the homepage without having an e
 # Save values to config.json
 # Prompt for initial/administrator user info (username, password)
 # Create database with the name provided (CouchDB)
-# Create basic set of [[Roles|roles]] in the system
-# Create [[Users|owner user document]] in database
+# Create basic set of [[roles|Roles]] in the system
+# Create [[owner user document|Users]] in database
 # Create intro content chunk
-# Create / [[Pages|page document]] with some example content
+# Create / [[page document|Pages]] with some example content
 # Reload the / page to show the example content (which should reference guiders to walk people through editing the page, eventually).
