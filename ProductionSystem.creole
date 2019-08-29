@@ -1,0 +1,9 @@
+= Content Production System =
+
+This is the part of the system which is responsible for creating and maintaining the content. This part itself has two subparts: the content storage and the content definition. You can think of it like data manipulation (DML) and data definition (DDL) in the SQL world. Only there is a CRUD UI built into it.
+
+* Content storage will expose itself as a REST-like JSON API.
+** GET /chunk/article/some-id -> {...} (JSON)
+
+* Content production will provide URI to pull the creation/edit screens for different chunks via the live site.
+* Very context driven

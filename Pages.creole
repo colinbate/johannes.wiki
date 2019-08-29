@@ -1,0 +1,14 @@
+== Pages ==
+
+
+
+=== Properties of pages ===
+
+* _id (page/path/to/page)
+* jcms_created
+* jcms_created_by
+* jcms_title
+* jcms_lastedited
+* jcms_lastedited_by
+* jcms_sections (list)
+* Anything else the content creator wants

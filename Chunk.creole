@@ -1,0 +1,51 @@
+== Chunk ==
+
+=== Properties of a chunk ===
+
+* _id (chunk/chunk-name)
+* title
+* body
+* metadata
+** type (chunk-type)
+** static
+*** created
+*** created_by
+*** lastedited
+*** lastedited_by
+** core
+*** author
+*** language (en, en-CA)
+*** media (text, photo, video, audio, etc)
+*** valid_from
+*** valid_to
+*** keywords
+** user
+*** location (etc.)
+
+=== Properties of a chunk-type ===
+
+* _id (chunk-type/type-name)
+* name
+* main (["title", "body"])
+* meta_section ([])
+** title
+** data (["core.author", "user.location"])
+
+=== Plain chunk-type ==
+{{{
+{
+	_id: "chunk-type/plain",
+	name: "Plain",
+	main: ["title","body"],
+	meta_section: [
+		{
+			title: "Core",
+			data: ["core.author", "core.keywords"]
+		},
+		{
+			title: "Extra",
+			data: ["core.valid_from", "core.valid_to", "core.language"]
+		}
+	],
+}
+}}}

@@ -1,1 +1,27 @@
-Welcome to the johannes wiki!
+{{johannes-logo.png|Johannes Content Management System}}
+
+Johannes is taking a small change in direction and will be split into two applications. Johannes will now be the name of the content renderer which will map content to pages and sections etc. The content production and storage will be the domain of a new application, which at this point remains nameless. I'd like to name it after some famous curator or librarian, I just need some time with the Internet to find someone.
+
+== Notes from AEA ==
+
+The first step needs to be setting up the content structure. Don't presuppose too much. Pages? Or Documents?
+Semantic content management. Well defined chunks.
+
+Separate content and display, so not page based.
+
+Write for the chunk, not the page.
+
+Chunk viewer -> tool to map metadata and content chunks to visual elements
+Designing with structured content. Placeholders, filters, metadata tools.
+
+Design principles from core values.
+
+== Technical Info ==
+
+* [[SetupProcess|Setup Process]]
+* [[Pages|Document structure]]
+* [[Users|User model]]
+
+==== Meta ====
+
+[[http://pygments.org/docs/lexers/|Pygment lexers]] | [[http://www.wikicreole.org/|Creole]]

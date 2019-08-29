@@ -1,0 +1,15 @@
+== Setup Process ==
+
+You enter into the setup process when you visit the homepage without having an existing database and it basically walks you through creating the database.
+
+# It should present default values, but you only change them if you need to.
+## Language (if more than one is present)
+## Database parameters (host, port, name)
+# Save values to config.json
+# Prompt for initial/administrator user info (username, password)
+# Create database with the name provided (CouchDB)
+# Create basic set of [[Roles|roles]] in the system
+# Create [[Users|owner user document]] in database
+# Create intro content chunk
+# Create / [[Pages|page document]] with some example content
+# Reload the / page to show the example content (which should reference guiders to walk people through editing the page, eventually).

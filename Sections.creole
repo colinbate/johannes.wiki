@@ -1,0 +1,7 @@
+== Sections ==
+
+=== Properties of a section ===
+
+* _id (section/section-name)
+* jcms_created
+* jcms_created_by

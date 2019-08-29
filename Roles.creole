@@ -1,0 +1,14 @@
+== Roles ==
+
+Base set of roles installed by the system:
+
+* Owner---usually only a single person, but not limited to such. This role has as much control as is possible via the tool itself. Obviously anyone with direct access to the database/web server holds all the keys :)
+* Author
+* Editor
+* Approver
+
+=== Properties of a role ===
+
+* _id (role/owner, role/author)
+* title
+* created

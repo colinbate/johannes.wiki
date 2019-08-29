@@ -1,0 +1,13 @@
+= Johannes Content Renderer =
+
+This is the part of system which is responsible for choosing which content gets displayed for which URLs.
+
+* Map chunks to URLs
+** Static mappings (/ -> ["chunk/plain/content1", "chunk/plain/content2"])
+** Entity type mappings (/article/<id> -> "chunk/article/<id>")
+** Query based mappings (/articles/new -> {type: "chunk/article", count: 5, orderby: {field: "created", direction: "desc"}})
+* Map chunks to output templates
+** By type (chunk/article -> "<article><h1>...</h1>...</article>")	
+** By (type and?) arbitrary property (.title == '' -> "<article>...</article>")
+* Map data types to output templates
+** By type (date -> "<date>...</date>")
