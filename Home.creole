@@ -18,10 +18,10 @@ Design principles from core values.
 
 == Technical Info ==
 
-* [[SetupProcess|Setup Process]]
-* [[Pages|Document structure]]
-* [[Users|User model]]
+* [[Setup Process|SetupProcess]]
+* [[Document structure|Pages]]
+* [[User model|Users]]
 
 ==== Meta ====
 
-[[http://pygments.org/docs/lexers/|Pygment lexers]] | [[http://www.wikicreole.org/|Creole]]
+[[Pygment lexers|http://pygments.org/docs/lexers/]] | [[Creole|http://www.wikicreole.org/]]
